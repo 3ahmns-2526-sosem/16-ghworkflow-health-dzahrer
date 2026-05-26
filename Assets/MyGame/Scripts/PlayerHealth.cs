@@ -6,4 +6,4 @@ public class PlayerHealth : MonoBehaviour
     {
         health = health - damage;
     }
-}
+}        
